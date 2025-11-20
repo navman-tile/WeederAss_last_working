@@ -1,0 +1,11 @@
+﻿  CrashAvoidance.cpp
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.h(21,17): warning C4490: 'override': incorrect use of override specifier; 'CrashAvoidance::communicate' does not match a base ref class method
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.h(21,17): message : 'new' or 'override' are only allowed when a matching base method from a ref class exists
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.h(28,17): warning C4490: 'override': incorrect use of override specifier; 'CrashAvoidance::connect' does not match a base ref class method
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.h(28,17): message : 'new' or 'override' are only allowed when a matching base method from a ref class exists
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.cpp(50,23): warning C4129: 'C': unrecognized character escape sequence
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.cpp(51,23): warning C4129: 'F': unrecognized character escape sequence
+C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\MTRN3500 Assignment 2\CrashAvoidance.cpp(60,18): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  CrashAvoidance.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+ControllerInterface_x64_Debug.lib(controllerInterface.obj) : warning LNK4099: PDB 'ControllerInterface_x64_Debug.pdb' was not found with 'ControllerInterface_x64_Debug.lib(controllerInterface.obj)' or at 'C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\Executables\ControllerInterface_x64_Debug.pdb'; linking object as if no debug info
+  MTRN3500 Assignment 2.vcxproj -> C:\Users\z5417679\source\repos\weeder-assignment-navman-tile\MTRN3500 Assignment 2\Executables\MTRN3500 Assignment 2.exe
